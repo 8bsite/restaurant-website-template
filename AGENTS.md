@@ -14,14 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:nav`: `.nav__toggle` `.nav__menu` `.nav__close`
-  - `section-script:opening`: `.op__hero`
-  - `section-script:contact`: `.ct__form` `.ct__done`
-  - `scene-script:day`: `.dy__pin` `.dy__track`
-  - `scene-script:market`: `.mk__spread` `.mk__print`
-  - `scene-script:footer`: `.ft__mark`
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Ombrelle` is 8, `Two menus` is 9, `Ombrelle moments` is 16, `Noon to midnight` is 16, `The brasserie card` is 18, `This morning` is 12, `After five` is 10, `Book a table` is 12.
 - The plan of the house in terrace is HTML and CSS (circles and outlines), not an image: change the number of parasols in the markup; the grid holds four per row and they open one after another in markup order.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f8f7f3 (page background), `--color-2` #141412 (text, buttons, rules), `--color-3` #999b69 (olive: story field, aperitivo panel, phone menu), `--color-4` #1c1d15 (night: bar, footer, the day track's end), `--color-5` #5c5e33 (dark olive parasol stripes), `--color-6` #5b5b55 (warm grey descriptions and captions), `--color-7` #2c3019 (parasol shadow over photos), `--color-8` #f0a64a (amber light warming the hero photo); body text needs 4.5:1 contrast.
@@ -32,7 +25,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - `data-8b-placeholder` (og-image, favicon, social, phone, email, form): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
 - Book a table buttons and links in the hero, the nav, the footer and "Ask about the back room" in terrace: now #contact; owner's target: your booking page (OpenTable, Resy, TheFork, SevenRooms), or keep the on-page form.
 - "Explore the menus" in the opening and the Menu links in the nav and footer: now #carte; owner's target: a menu PDF or menu page if you publish one, or keep the on-page menu.
-- The form in `#contact` (fields `name`, `contact`, `date`, `time`, `guests`, `area`, `note`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `contact`, `date`, `time`, `guests`, `area`, `note`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Ombrelle (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (23, Unsplash: opening 3, moments 6, day 5, carte 1, market 5, bar 2, terrace 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
