@@ -1,0 +1,19 @@
+/* section:market: from the HTML version's <style data-8b-part="section:market"> block */
+@layer template.sections {
+#market { overflow: clip; padding: clamp(72px, 9vw, 140px) 0 clamp(72px, 8vw, 120px); background: var(--color-1); }
+#market .mk__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 34ch); align-items: end; gap: 24px; padding: 0 var(--space-2) clamp(32px, 4vw, 56px); }
+#market .mk__title { font-size: min(7vw, calc(40vw / (var(--len) * .6))); }
+#market .mk__spread { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-1); }
+#market .mk__item { display: grid; align-content: start; gap: 14px; }
+#market .mk__print { position: relative; aspect-ratio: 1; overflow: clip; }
+#market .mk__print img { width: 100%; height: 100%; object-fit: cover; }
+#market .mk__note { display: grid; gap: 4px; padding: 0 clamp(10px, 1.2vw, 18px); }
+#market .mk__note .m-text-4 + .m-text-4 { color: var(--color-6); }
+@media (max-width: 719.98px) {
+  #market .mk__head { grid-template-columns: 1fr; }
+  #market .mk__title { font-size: calc(80vw / (var(--len) * .6)); }
+  #market .mk__spread { grid-template-columns: 1fr 1fr; row-gap: 28px; }
+  #market .mk__item:first-child { grid-column: 1 / -1; }
+  #market .mk__item:first-child .mk__print { aspect-ratio: 16 / 10; }
+}
+}

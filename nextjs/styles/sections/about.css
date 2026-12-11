@@ -1,0 +1,14 @@
+/* section:about: from the HTML version's <style data-8b-part="section:about"> block */
+@layer template.sections {
+#about { position: relative; overflow: clip; display: grid; place-items: center; min-height: 100vh; min-height: 100svh; padding: 18vh var(--space-2); isolation: isolate; }
+#about .ab__field { position: absolute; inset: 0; z-index: -1; background: var(--color-3); }
+#about .ab__inner { display: grid; grid-template-columns: max-content minmax(0, 27ch); column-gap: clamp(20px, 2.4vw, 34px); align-items: start; transform: translateX(4vw); }
+#about .ab__title { width: max-content; font-size: clamp(40px, 5.4vw, 84px); line-height: .94; }
+#about .ab__title .line { display: block; text-align: justify; text-align-last: justify; }
+#about .ab__copy { display: grid; gap: 28px; justify-items: start; padding-top: 2px; }
+@media (max-width: 719.98px) {
+  #about { padding: 16vh var(--space-2); }
+  #about .ab__inner { grid-template-columns: 1fr; row-gap: 28px; transform: none; }
+  #about .ab__title { font-size: clamp(36px, 12vw, 60px); }
+}
+}

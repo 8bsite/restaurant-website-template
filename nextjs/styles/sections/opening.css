@@ -1,0 +1,59 @@
+/* section:opening: from the HTML version's <style data-8b-part="section:opening"> block */
+@layer template.sections {
+#opening { position: relative; overflow: clip; background: var(--color-1); }
+#opening .op__hero { position: sticky; top: 0; z-index: 0; display: flex; flex-direction: column; height: 100vh; height: 100svh; min-height: 520px; }
+#opening .op__band { flex: none; padding: clamp(14px, 1.7vw, 24px) var(--space-2) clamp(14px, 1.6vw, 22px); }
+#opening .op__mark { font-size: calc(35vw / (var(--len) * .6)); overflow: clip; padding-bottom: .02em; }
+#opening .op__mark-in { display: block; }
+#opening .op__photo { position: relative; flex: 1; min-height: 0; overflow: clip; }
+#opening .op__frame { position: absolute; inset: 0; overflow: clip; }
+#opening .op__frame img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 50%; }
+#opening .op__light { position: absolute; inset: 0; background: radial-gradient(130% 100% at 92% 0%, var(--color-8), transparent 82%); mix-blend-mode: multiply; opacity: 0; pointer-events: none; }
+#opening .op__shade { position: absolute; left: 3%; top: 17%; width: 31%; aspect-ratio: 1.1; pointer-events: none; mix-blend-mode: multiply; }
+#opening .op__shade-in, #opening .op__shade-sway { width: 100%; height: 100%; }
+#opening .op__shade-disc { position: relative; }
+#opening .op__shade-disc { width: 100%; height: 100%; opacity: .5; filter: blur(9px); }
+#opening .op__shade-disc::before { content: ""; position: absolute; inset: 0; background: var(--color-7); clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%); }
+#opening .op__label { position: absolute; left: var(--space-2); top: clamp(16px, 2.4vw, 34px); font-size: clamp(17px, 1.95vw, 27px); line-height: 1.04; }
+#opening .op__cta { position: absolute; left: var(--space-2); bottom: clamp(16px, 2.6vw, 36px); display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+#opening .op__next { position: relative; z-index: 1; background: var(--color-1); }
+#opening .op__intro { display: grid; grid-template-columns: minmax(0, 31fr) minmax(0, 30fr) minmax(0, 39fr); column-gap: clamp(16px, 2.2vw, 32px); padding: clamp(40px, 4.8vw, 66px) var(--space-2) clamp(48px, 5.6vw, 78px); }
+#opening .op__title { font-size: min(7vw, calc(29vw / (var(--len) * .6))); align-self: start; }
+#opening .op__title .line { display: inline-block; }
+#opening .op__copy { display: grid; gap: 22px; justify-items: start; max-width: 34ch; padding-top: 4px; }
+#opening .op__pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-1); }
+#opening .op__pair figure { position: relative; }
+#opening .op__pair .op__shot { aspect-ratio: 362 / 440; overflow: clip; }
+#opening .op__pair img { width: 100%; height: 100%; object-fit: cover; }
+#opening .op__pair figcaption { display: flex; justify-content: space-between; gap: 12px; padding: 12px var(--space-2) 16px; }
+#opening .op__pair figure + figure figcaption { flex-direction: row-reverse; text-align: right; }
+@media (max-width: 719.98px) {
+  #opening .op__mark { font-size: calc(64vw / (var(--len) * .6)); }
+  #opening .op__frame img { object-position: 14% 50%; }
+  #opening .op__shade { left: -10%; top: 12%; width: 70%; }
+  #opening .op__label { font-size: 18px; background: var(--color-1); padding: 6px 8px 5px; margin-left: -8px; }
+  #opening .op__cta p { background: var(--color-1); padding: 5px 8px; }
+  #opening .op__cta { right: var(--space-2); gap: 14px; }
+  #opening .op__intro { grid-template-columns: 1fr; row-gap: 22px; padding-top: 36px; padding-bottom: 40px; }
+  #opening .op__title { font-size: calc(78vw / (var(--len) * .6)); }
+  #opening .op__pair .op__shot { aspect-ratio: 3 / 4.4; }
+  #opening .op__pair figcaption { display: grid; gap: 2px; padding: 10px 12px 14px; }
+  #opening .op__pair figure + figure figcaption { text-align: right; justify-items: end; }
+}
+@media (min-width: 720px) and (max-aspect-ratio: 13/10) {
+  #opening .op__label { background: var(--color-1); padding: 6px 10px 5px; margin-left: -10px; }
+  #opening .op__cta p { background: var(--color-1); padding: 5px 8px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #opening .op__frame { animation: op-rise 1.1s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op__mark-in { animation: op-mark .95s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op__label, #opening .op__cta { animation: op-lift .8s .3s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op__shade-in { animation: op-shade 1.1s .1s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op__shade-sway { animation: op-sway 4.6s ease-in-out infinite alternate; }
+  @keyframes op-rise { from { clip-path: inset(16% 0 0 0); transform: scale(1.06); } }
+  @keyframes op-mark { from { transform: translateY(62%); } }
+  @keyframes op-lift { from { opacity: 0; transform: translateY(14px); } }
+  @keyframes op-shade { from { opacity: 0; transform: scale(.7); } }
+  @keyframes op-sway { from { transform: translate(-9%, -3%) rotate(-7deg) scale(1.03); } to { transform: translate(9%, 5%) rotate(6deg) scale(.95); } }
+}
+}

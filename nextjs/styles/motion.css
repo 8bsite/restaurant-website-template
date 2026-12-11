@@ -1,0 +1,14 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] [data-8b-motion~="flush"] { view-timeline: --motion-flush block; view-timeline-inset: 0; animation-name: motion-flush-translate; animation-timeline: --motion-flush; animation-range: cover 0% cover 42vh; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] [data-8b-motion~="cut"] { animation-name: motion-cut-clippath; animation-duration: 1.05s; animation-delay: calc(0s + var(--cut-delay, 0s)); animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="cut"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="cut"] img { animation-name: motion-cut-img-scale; animation-duration: 1.4s; animation-delay: calc(0s + var(--cut-delay, 0s)); animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="cut"].is-in img { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="shade"] { view-timeline: --motion-shade block; view-timeline-inset: 0; }
+[data-8b-live] [data-8b-motion~="shade"]::after { content: ''; position: absolute; left: -25%; top: -30%; width: 90%; aspect-ratio: 1.2; border-radius: 50%; pointer-events: none; mix-blend-mode: multiply; background: radial-gradient(closest-side, var(--color-7) 55%, transparent); opacity: .45; animation-name: motion-shade; animation-timeline: --motion-shade; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes motion-shade { 0% { translate: -45% -20%; scale: 0.85; } 100% { translate: 95% 60%; scale: 1.25; } }
+@keyframes motion-flush-translate { 0% { translate: 20vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes motion-cut-clippath { 0% { clip-path: inset(0% 49.5%); } 100% { clip-path: inset(0%); } }
+@keyframes motion-cut-img-scale { 0% { scale: 1.16; } 100% { scale: 1; } }
+}

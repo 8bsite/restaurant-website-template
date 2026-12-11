@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make it the site for <my restaurant: name, food, address, opening, kitchen and bar hours, dishes and prices, bar card, seats per area, booking rules, phone, email, Instagram>. Start with the name, address, hours, the four courses and the bar card. Set each --len number to its heading's character count. Motion is CSS scroll-driven animation plus an inline kit: keep the gate script in the head, the section ids, data-8b-section and data-8b-motion attributes and the classes AGENTS.md lists; add no animation library. Drop the supplier notes and quotes unless real. Never invent prices, hours, allergens, suppliers, reviews or contacts; ask me.
 ```
 
-In a vibe coding session, this restaurant website template for [Claude Code in a terminal](https://8b.com/templates/for-claude-code/), Cursor or Codex starts with the facts only the owner has: name, address, opening hours, kitchen and bar hours, every dish and price, the allergen note, seat counts, booking rules and real contacts. The agent should ask for them, never invent them. Prices are data elements, so change the value and the visible number together, and name the currency in the note beside the menu heading. Reset each --len number to its heading's new character count, and remove the deliveries and quotes sections unless real suppliers and guests can fill them.
+When you vibe code in a terminal with Claude Code, Cursor or Codex, this restaurant website template starts with the facts only the owner has: name, address, opening hours, kitchen and bar hours, every dish and price, the allergen note, seat counts, booking rules and real contacts; the steps are in the guide that goes with [UI templates for Claude Code](https://8b.com/templates/for-claude-code/). The agent should ask for them, never invent them. Prices are data elements, so change the value and the visible number together, and name the currency in the note beside the menu heading. Reset each --len number to its heading's new character count, and remove the deliveries and quotes sections unless real suppliers and guests can fill them.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=restaurant-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -78,6 +78,15 @@ As a website template for restaurant owners, it fits when the kitchen keeps a da
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, social, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/restaurant-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

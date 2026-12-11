@@ -1,0 +1,24 @@
+/* section:carte: from the HTML version's <style data-8b-part="section:carte"> block */
+@layer template.sections {
+#carte { overflow: clip; padding: clamp(72px, 9vw, 140px) var(--space-2) clamp(72px, 9vw, 140px); }
+#carte .ca__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 32ch); align-items: end; gap: 24px; padding-bottom: clamp(32px, 4vw, 60px); border-bottom: 1px solid var(--color-2); }
+#carte .ca__title { font-size: min(7vw, calc(62vw / (var(--len) * .6))); }
+#carte .ca__note { color: var(--color-6); }
+#carte .ca__body { display: grid; grid-template-columns: minmax(0, 31fr) minmax(0, 69fr); column-gap: clamp(20px, 3vw, 48px); padding-top: clamp(28px, 3vw, 44px); }
+#carte .ca__aside { position: sticky; top: 96px; align-self: start; display: grid; gap: 22px; }
+#carte .ca__index { display: grid; justify-items: start; gap: 2px; }
+#carte .ca__photo { position: relative; aspect-ratio: 4 / 5; overflow: clip; max-width: 340px; }
+#carte .ca__photo img { width: 100%; height: 100%; object-fit: cover; }
+#carte .ca__courses { display: grid; gap: clamp(36px, 4vw, 60px); }
+#carte .ca__course { scroll-margin-top: 110px; }
+#carte .ca__course > h3 { padding-bottom: 12px; }
+#carte .ca__item { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; row-gap: 3px; padding: 14px 0 15px; border-top: 1px solid color-mix(in oklab, var(--color-2) 18%, transparent); }
+#carte .ca__item .m-text-4 { color: var(--color-6); grid-column: 1; }
+#carte .ca__price { grid-column: 2; grid-row: 1; text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 719.98px) {
+  #carte .ca__head { grid-template-columns: 1fr; }
+  #carte .ca__title { font-size: calc(88vw / (var(--len) * .6)); }
+  #carte .ca__body { grid-template-columns: 1fr; row-gap: 36px; }
+  #carte .ca__aside { position: static; grid-template-columns: 1fr 1fr; align-items: start; }
+}
+}

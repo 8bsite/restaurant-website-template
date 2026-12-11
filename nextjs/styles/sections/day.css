@@ -1,0 +1,24 @@
+/* section:day: from the HTML version's <style data-8b-part="section:day"> block */
+@layer template.sections {
+#day { position: relative; }
+#day .dy__pin { padding-top: clamp(64px, 8vw, 120px); }
+#day .dy__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30ch); align-items: end; gap: 24px; padding: 0 var(--space-2) clamp(28px, 3.4vw, 48px); }
+#day .dy__title { font-size: min(7vw, calc(50vw / (var(--len) * .6))); }
+#day .dy__track { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+#day .dy__panel { display: grid; min-width: 0; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; align-content: start; gap: 14px; padding: 22px clamp(14px, 1.4vw, 22px) 26px; }
+#day .dy__panel:nth-child(3) { background: var(--color-3); }
+#day .dy__panel:nth-child(4), #day .dy__panel:nth-child(5) { background: var(--color-4); color: var(--color-1); }
+#day .dy__name { font-size: clamp(30px, 2.7vw, 44px); }
+#day .dy__photo { position: relative; aspect-ratio: 4 / 5; overflow: clip; margin-top: 6px; }
+#day .dy__photo img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 959.98px) {
+  #day .dy__head { grid-template-columns: 1fr; }
+  #day .dy__track { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 719.98px) {
+  #day .dy__title { font-size: calc(86vw / (var(--len) * .6)); }
+  #day .dy__track { grid-template-columns: 1fr; }
+  #day .dy__panel { padding: 28px var(--space-2) 32px; }
+  #day .dy__photo { aspect-ratio: 4 / 3; }
+}
+}

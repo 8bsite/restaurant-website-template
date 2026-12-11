@@ -1,0 +1,6 @@
+/* scene:footer: from the HTML version's <style data-8b-part="scene:footer"> block */
+@layer template.scenes {
+[data-8b-live] #footer .ft__mark { view-timeline: --footer-mark block; view-timeline-inset: 0; }
+[data-8b-live] #footer .ft__mark .c { display: inline-block; white-space: pre; animation-name: footer-mark-close; animation-timeline: --footer-mark; animation-range: entry 0% entry calc(100% + 4vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+@keyframes footer-mark-close { 0% { translate: calc((var(--i) - (var(--n) - 1) / 2) * min(4.5vw, 64px)) 0px; } 100% { translate: 0px 0px; } }
+}

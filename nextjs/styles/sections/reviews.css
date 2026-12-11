@@ -1,0 +1,14 @@
+/* section:reviews: from the HTML version's <style data-8b-part="section:reviews"> block */
+@layer template.sections {
+#reviews { overflow: clip; padding: clamp(80px, 10vw, 150px) var(--space-2); border-top: 1px solid var(--color-2); }
+#reviews .rv__title { padding-bottom: clamp(36px, 5vw, 72px); }
+#reviews .rv__list { display: grid; gap: clamp(64px, 9vw, 130px); }
+#reviews .rv__item { max-width: 17em; font-size: clamp(27px, 3.3vw, 46px); }
+#reviews .rv__item:nth-child(2) { margin-left: auto; }
+#reviews .rv__item:nth-child(3) { margin-left: 16%; }
+#reviews .rv__item figure { display: grid; gap: 20px; }
+#reviews .rv__item figcaption { color: var(--color-6); }
+@media (max-width: 719.98px) {
+  #reviews .rv__item:nth-child(3) { margin-left: 0; }
+}
+}

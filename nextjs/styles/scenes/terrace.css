@@ -1,0 +1,15 @@
+/* scene:terrace: from the HTML version's <style data-8b-part="scene:terrace"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-10566a: linear(0, 0.1064, 0.2058, 0.2984, 0.3844, 0.4641, 0.5376, 0.6052, 0.6672, 0.7237, 0.775, 0.8213, 0.8628, 0.8998, 0.9324, 0.9609, 0.9856, 1.0066, 1.0242, 1.0386, 1.05, 1.0587, 1.0648, 1.0686, 1.0704, 1.0703, 1.0686, 1.0655, 1.0612, 1.056, 1.05, 1.0435, 1.0368, 1.03, 1.0234, 1.0172, 1.0116, 1.0069, 1.0032, 1.0008, 1); }
+[data-8b-live] #terrace .te__plan { view-timeline: --terrace-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #terrace .te__square > .te__parasol, [data-8b-live] #terrace .te__room, [data-8b-live] #terrace .te__back, [data-8b-live] #terrace .te__counter { animation-timeline: --terrace-t1; animation-fill-mode: both; }
+[data-8b-live] #terrace .te__square > .te__parasol { animation-name: terrace-span-te-parasol-scale, terrace-span-te-parasol-rotate; animation-range: cover calc(12vh - 2.963vh * var(--i) + 4.004% * var(--i)) cover calc(34.034% + 4.004% * var(--i) - 13.1852vh - 2.9629vh * var(--i)); animation-timing-function: var(--ease-10566a); transform: none; }
+[data-8b-live] #terrace .te__room { animation-name: terrace-div-te-room-clippath; animation-range: cover calc(50.0501% - 25.037vh) cover calc(80.0801% - 47.2593vh); animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+[data-8b-live] #terrace .te__back { animation-name: terrace-div-te-back-clippath; animation-range: cover calc(66.0661% - 36.8889vh) cover calc(90.0901% - 54.6667vh); animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+[data-8b-live] #terrace .te__counter { animation-name: terrace-span-te-counter-scale; animation-range: cover calc(68.0681% - 38.3704vh) cover calc(88.0881% - 53.1852vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+@keyframes terrace-span-te-parasol-scale { 0% { scale: 0.06; } 0.002% { scale: 0.0612; } 100% { scale: 1; } }
+@keyframes terrace-span-te-parasol-rotate { 0% { rotate: -150deg; } 0.002% { rotate: -149.806deg; } 100% { rotate: 0deg; } }
+@keyframes terrace-div-te-room-clippath { 0% { clip-path: inset(0% 100% 0% 0%); } 100% { clip-path: inset(0%); } }
+@keyframes terrace-div-te-back-clippath { 0% { clip-path: inset(0% 0% 100%); } 100% { clip-path: inset(0%); } }
+@keyframes terrace-span-te-counter-scale { 0% { scale: 0 1; } 0.002% { scale: 0.0015 1; } 100% { scale: 1; } }
+}

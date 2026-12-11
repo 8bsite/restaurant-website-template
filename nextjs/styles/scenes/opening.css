@@ -1,0 +1,50 @@
+/* scene:opening: from the HTML version's <style data-8b-part="scene:opening"> block */
+@layer template.scenes {
+[data-8b-live] #opening { view-timeline: --opening-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #opening .op__shade, [data-8b-live] #opening .op__frame > img, [data-8b-live] #opening .op__light, [data-8b-live] #opening .op__title > span:nth-of-type(-n+2), [data-8b-live] #opening .op__pair > figure:nth-of-type(-n+2), [data-8b-live] #opening .op__pair > figure:nth-of-type(-n+2) > figcaption { animation-timeline: --opening-t1; animation-fill-mode: both; }
+[data-8b-live] #opening .op__shade { animation-range: cover 100vh cover calc(72% - 44vh); animation-timing-function: linear; transform: none; }
+[data-8b-live] #opening .op__frame > img { animation-name: opening-div-op-frame-img-scale; animation-range: cover 100vh cover calc(72% - 44vh); animation-timing-function: linear; transform: none; }
+[data-8b-live] #opening .op__light { animation-name: opening-div-op-light-opacity; animation-range: cover calc(2% + 96vh) cover calc(62% - 24vh); animation-timing-function: linear; }
+[data-8b-live] #opening .op__title > span:nth-of-type(1) { animation-range: cover calc(3% + 94vh) cover calc(33.9091% + 32.1818vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+[data-8b-live] #opening .op__title > span:nth-of-type(2) { animation-range: cover calc(6.0909% + 87.8182vh) cover calc(37% + 26vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+[data-8b-live] #opening .op__pair > figure:nth-of-type(-n+2) { animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); }
+[data-8b-live] #opening .op__pair > figure:nth-of-type(1) { animation-range: cover calc(28% + 44vh) cover calc(88% - 76vh); transform: none; }
+[data-8b-live] #opening .op__pair > figure:nth-of-type(2) { animation-range: cover calc(28% + 44vh) cover calc(92% - 84vh); transform: none; }
+[data-8b-live] #opening .op__pair > figure:nth-of-type(-n+2) > figcaption { animation-range: cover calc(74% - 48vh) cover calc(88% - 76vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1), cubic-bezier(0.3333, 1, 0.6667, 1), linear; }
+[data-8b-live] #opening .op__pair > figure:nth-of-type(1) > figcaption { animation-name: opening-div-op-pair-figcaption-translate, opening-div-op-pair-figcaption-opacity, opening-div-op-pair-figcaption-visibility; transform: none; }
+[data-8b-live] #opening .op__pair > figure:nth-of-type(2) > figcaption { animation-name: opening-div-op-pair-figcaption-translate-2, opening-div-op-pair-figcaption-opacity, opening-div-op-pair-figcaption-visibility; transform: none; }
+@keyframes opening-div-op-shade-translate-d { 0% { translate: 0px 0px; } 100% { translate: 128% 18%; } }
+@keyframes opening-div-op-shade-translate-m { 0% { translate: 0px 0px; } 100% { translate: 30% 70%; } }
+@keyframes opening-div-op-shade-rotate-d { 0% { rotate: 0deg; } 100% { rotate: 9deg; } }
+@keyframes opening-div-op-shade-rotate-m { 0% { rotate: 0deg; } 100% { rotate: 24deg; } }
+@keyframes opening-div-op-shade-scale-d { 0% { scale: 1; } 100% { scale: 2.3 1.1; } }
+@keyframes opening-div-op-shade-scale-m { 0% { scale: 1; } 100% { scale: 1.6 1.1; } }
+@keyframes opening-div-op-frame-img-scale { 0% { scale: 1; } 100% { scale: 1.1; } }
+@keyframes opening-div-op-light-opacity { 0% { opacity: 0; } 100% { opacity: 0.72; } }
+@keyframes opening-span-line-translate-d { 0% { translate: 165.662% 0px; } 100% { translate: 0px 0px; } }
+@keyframes opening-span-line-translate-m { 0% { translate: 61.594% 0px; } 100% { translate: 0px 0px; } }
+@keyframes opening-span-line-translate-2-d { 0% { translate: -112.396% 0px; } 100% { translate: 0px 0px; } }
+@keyframes opening-span-line-translate-2-m { 0% { translate: -41.794% 0px; } 100% { translate: 0px 0px; } }
+@keyframes opening-div-op-pair-figure-translate-d { 0% { translate: -5.031% 9%; } 100% { translate: 0px 0px; } }
+@keyframes opening-div-op-pair-figure-translate-m { 0% { translate: -10px 6%; } 100% { translate: 0px 0px; } }
+@keyframes opening-div-op-pair-figure-translate-2-d { 0% { translate: 5.031% 22%; } 100% { translate: 0px 0px; } }
+@keyframes opening-div-op-pair-figure-translate-2-m { 0% { translate: 10px 14%; } 100% { translate: 0px 0px; } }
+@keyframes opening-div-op-pair-figcaption-translate { 0% { translate: 36px 0px; } 100% { translate: 0px 0px; } }
+@keyframes opening-div-op-pair-figcaption-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes opening-div-op-pair-figcaption-visibility { 0% { visibility: hidden; } 0.002% { visibility: visible; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 100% { visibility: visible; } }
+@keyframes opening-div-op-pair-figcaption-translate-2 { 0% { translate: -36px 0px; } 100% { translate: 0px 0px; } }
+@media (min-width: 720px) {
+  [data-8b-live] #opening .op__shade { animation-name: opening-div-op-shade-translate-d, opening-div-op-shade-rotate-d, opening-div-op-shade-scale-d; }
+  [data-8b-live] #opening .op__title > span:nth-of-type(1) { animation-name: opening-span-line-translate-d; }
+  [data-8b-live] #opening .op__title > span:nth-of-type(2) { animation-name: opening-span-line-translate-2-d; }
+  [data-8b-live] #opening .op__pair > figure:nth-of-type(1) { animation-name: opening-div-op-pair-figure-translate-d; }
+  [data-8b-live] #opening .op__pair > figure:nth-of-type(2) { animation-name: opening-div-op-pair-figure-translate-2-d; }
+}
+@media (max-width: 719px) {
+  [data-8b-live] #opening .op__shade { animation-name: opening-div-op-shade-translate-m, opening-div-op-shade-rotate-m, opening-div-op-shade-scale-m; }
+  [data-8b-live] #opening .op__title > span:nth-of-type(1) { animation-name: opening-span-line-translate-m; }
+  [data-8b-live] #opening .op__title > span:nth-of-type(2) { animation-name: opening-span-line-translate-2-m; }
+  [data-8b-live] #opening .op__pair > figure:nth-of-type(1) { animation-name: opening-div-op-pair-figure-translate-m; }
+  [data-8b-live] #opening .op__pair > figure:nth-of-type(2) { animation-name: opening-div-op-pair-figure-translate-2-m; }
+}
+}

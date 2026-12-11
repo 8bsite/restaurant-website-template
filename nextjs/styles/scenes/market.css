@@ -1,0 +1,15 @@
+/* scene:market: from the HTML version's <style data-8b-part="scene:market"> block */
+@layer template.scenes {
+[data-8b-live] #market .mk__spread > li > .mk__print { z-index: calc(var(--n) - var(--i)); }
+[data-8b-live] #market { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #market .mk__spread { view-timeline: --market-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #market .mk__spread > li > .mk__print { animation-timeline: --market-t1; animation-range: cover calc(8vh - 0.6vh * var(--i) + 3% * var(--i)) cover calc(31% + 3% * var(--i) + 1.8vh - 0.6vh * var(--i)); animation-fill-mode: both; transform: none; }
+[data-8b-live] #market .mk__spread > li > .mk__note { animation-name: market-div-mk-note-translate, market-div-mk-note-opacity, market-div-mk-note-visibility; animation-timeline: --market-t1; animation-range: cover calc(31% + 2% * var(--i) + 1.8vh - 0.4vh * var(--i)) cover calc(42% + 2% * var(--i) - 0.4vh - 0.4vh * var(--i)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1), cubic-bezier(0.3333, 1, 0.6667, 1), linear; animation-fill-mode: both; transform: none; }
+@keyframes market-print-translate { 0% { translate: var(--market-x, 0px) var(--market-y, 0px); } 100% { translate: 0px 0px; } }
+@keyframes market-figure-mk-print-rotate { 0% { rotate: var(--market-figure-mk-print-rotate-from, -7deg); } 100% { rotate: 0deg; } }
+@keyframes market-figure-mk-print-scale { 0% { scale: 0.82; } 100% { scale: 1; } }
+@keyframes market-div-mk-note-translate { 0% { translate: 0px 24px; } 100% { translate: 0px 0px; } }
+@keyframes market-div-mk-note-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes market-div-mk-note-visibility { 0% { visibility: hidden; } 0.002% { visibility: visible; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 100% { visibility: visible; } }
+[data-8b-live] #market .mk__spread > li > .mk__print { animation-name: market-print-translate, market-figure-mk-print-rotate, market-figure-mk-print-scale; animation-timing-function: var(--ease-power2-inout), cubic-bezier(0.65, 0, 0.35, 1), cubic-bezier(0.65, 0, 0.35, 1); }
+}

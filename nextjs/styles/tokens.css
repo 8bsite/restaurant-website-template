@@ -1,0 +1,17 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #f8f7f3;
+  --color-2: #141412;
+  --color-3: #999b69;
+  --color-4: #1c1d15;
+  --color-5: #5c5e33;
+  --color-6: #5b5b55;
+  --color-7: #2c3019;
+  --color-8: #f0a64a;
+  --font-1: "Schibsted Grotesk", "Schibsted Grotesk Fallback", "Helvetica Neue", Arial, sans-serif;
+  --shadow-1: 0 1px 0 color-mix(in oklab, var(--color-2) 12%, transparent);
+  --space-1: 8px;
+  --space-2: clamp(16px, 3.2vw, 44px);
+}
+}

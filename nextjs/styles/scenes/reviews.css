@@ -1,0 +1,10 @@
+/* scene:reviews: from the HTML version's <style data-8b-part="scene:reviews"> block */
+@layer template.scenes {
+[data-8b-live] #reviews .rv__list > li { view-timeline: --reviews-item block; view-timeline-inset: 0; }
+[data-8b-live] #reviews .rv__list > li > figure > blockquote, [data-8b-live] #reviews .rv__list > li > figure > .m-text-3 { animation-timeline: --reviews-item; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes reviews-quote { 0% { translate: calc(var(--reviews-dir) * var(--reviews-travel)) 0px; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); } 38% { translate: 0px 0px; } 62% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); } 100% { translate: calc(var(--reviews-dir) * var(--reviews-travel) * -0.7) 0px; } }
+@keyframes reviews-by { 0% { translate: calc(var(--reviews-dir) * var(--reviews-travel) * -0.6) 0px; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); } 38% { translate: 0px 0px; } 62% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); } 100% { translate: calc(var(--reviews-dir) * var(--reviews-travel) * 0.4) 0px; } }
+[data-8b-live] #reviews .rv__list > li { --reviews-dir: calc(1 - 2 * mod(var(--i, 0), 2)); --reviews-travel: min(16vw, 240px); }
+[data-8b-live] #reviews .rv__list > li > figure > blockquote { animation-name: reviews-quote; }
+[data-8b-live] #reviews .rv__list > li > figure > .m-text-3 { animation-name: reviews-by; }
+}
