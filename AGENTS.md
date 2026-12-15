@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Ombrelle` is 8, `Two menus` is 9, `Ombrelle moments` is 16, `Noon to midnight` is 16, `The brasserie card` is 18, `This morning` is 12, `After five` is 10, `Book a table` is 12.
 - The plan of the house in terrace is HTML and CSS (circles and outlines), not an image: change the number of parasols in the markup; the grid holds four per row and they open one after another in markup order.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f8f7f3 (page background), `--color-2` #141412 (text, buttons, rules), `--color-3` #999b69 (olive: story field, aperitivo panel, phone menu), `--color-4` #1c1d15 (night: bar, footer, the day track's end), `--color-5` #5c5e33 (dark olive parasol stripes), `--color-6` #5b5b55 (warm grey descriptions and captions), `--color-7` #2c3019 (parasol shadow over photos), `--color-8` #f0a64a (amber light warming the hero photo); body text needs 4.5:1 contrast.
@@ -46,8 +46,8 @@ All demo text, never to be invented:
 
 ## Known limits
 - Without JavaScript the phone menu button cannot open the overlay; on phones the footer still links Menu, the day, Terrace and Book a table, but not Home or About.
-- The day track pins the section and scrolls sideways only in browsers with CSS scroll-driven animations and with motion allowed; elsewhere (Firefox today, or reduced motion) the five services sit in a static strip.
+- The day track pins the section and scrolls sideways only in browsers with CSS scroll-driven animations and with motion allowed; elsewhere (older browsers, or reduced motion) the five services sit in a static strip.
 - Some counts are fixed in the CSS: the two lines of "Two menus" and the two photos under it in opening, and the three heading lines in about, each have their own rule, so an added line or photo stays still; the colour stops of the day ground are set for five services.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Ombrelle left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Ombrelle left only in class names.
