@@ -19,7 +19,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The plan of the house in terrace is HTML and CSS (circles and outlines), not an image: change the number of parasols in the markup; the grid holds four per row and they open one after another in markup order.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f8f7f3 (page background), `--color-2` #141412 (text, buttons, rules), `--color-3` #999b69 (olive: story field, aperitivo panel, phone menu), `--color-4` #1c1d15 (night: bar, footer, the day track's end), `--color-5` #5c5e33 (dark olive parasol stripes), `--color-6` #5b5b55 (warm grey descriptions and captions), `--color-7` #2c3019 (parasol shadow over photos), `--color-8` #f0a64a (amber light warming the hero photo); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, social, phone, email, form): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
